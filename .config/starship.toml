@@ -1,0 +1,9 @@
+format = "$directory$character"
+
+[directory]
+style = "bold"
+
+[character]
+success_symbol = "[❯](purple)"
+error_symbol = "[❯](red)"
+

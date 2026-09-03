@@ -1,0 +1,59 @@
+{
+    "workbench.colorTheme": "Monokai",
+    "liveServer.settings.donotShowInfoMsg": true,
+    "window.zoomLevel": 1,
+    "python.defaultInterpreterPath": "/opt/homebrew/bin/python3.12",
+    "accessibility.signalOptions.volume": 0,
+    "vim.handleKeys": {
+    "<C-c>": false,   // don't hijack Ctrl-C
+    "<D-c>": false,   // don't hijack Cmd-C (mac)
+    "<D-v>": false    // don't hijack Cmd-V (mac)
+    },
+    "vim.useSystemClipboard": true,
+    "vim.overrideCopy": false,
+    "C_Cpp.default.compilerPath": "/opt/homebrew/bin/g++-15",
+    "C_Cpp.default.cppStandard": "c++17",
+    "workbench.activityBar.location": "top",
+    "editor.tokenColorCustomizations": {
+    "textMateRules": [
+        {
+        "scope": "*",
+        "settings": { "fontStyle": "" }
+        }
+    ]
+    },
+  "editor.semanticTokenColorCustomizations": {
+    "rules": {
+      "*": {
+        "fontStyle": ""
+      }
+    }
+  },
+  // ---------- Neovim integration ----------
+  "vscode-neovim.neovimExecutablePaths.darwin": "/opt/homebrew/bin/nvim",
+  "vscode-neovim.neovimInitVimPaths.darwin": "$HOME/.config/nvim/init.lua",
+
+  // ---------- Editor UI to match your nvim config ----------
+  "workbench.colorTheme": "Monokai",
+  "editor.lineNumbers": "relative",
+  "editor.renderLineHighlight": "line",
+
+  // indentation: 2 spaces, like your init.lua
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false,
+
+  // semantic / rich highlighting (treesitter-ish)
+  "editor.semanticHighlighting.enabled": true,
+  "editor.bracketPairColorization.enabled": true,
+
+  // ---------- Search highlighting (make current match pop) ----------
+  "editor.find.highlightCurrentFindMatch": true,
+  "editor.find.decorations.colors": true,
+  "workbench.colorCustomizations": {
+    "editor.findMatchBackground": "#ff9e00",
+    "editor.findMatchBorder": "#ffffff",
+    "editor.findMatchHighlightBackground": "#ff9e0060",
+    "editor.findMatchHighlightBorder": "#ffec99"
+  }
+}
